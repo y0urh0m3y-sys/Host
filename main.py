@@ -53,8 +53,8 @@ BOT_API_ID = int(os.environ.get("BOT_API_ID", "33248589"))
 BOT_API_HASH = os.environ.get("BOT_API_HASH", "cb94a9acfa11e9aaf1195610f4144e65")
 
 # Mandatory Channel for /start verification
-REQUIRED_CHANNEL_USERNAME = "enerzonends"
-REQUIRED_CHANNEL_URL = "https://t.me/enerzonends"
+REQUIRED_CHANNEL_USERNAME = "enerz0nends"
+REQUIRED_CHANNEL_URL = "https://t.me/enerz0nends"
 
 ADMIN_ID_RAW = os.environ.get("ADMIN_ID", "")
 ADMIN_ID = int(ADMIN_ID_RAW) if ADMIN_ID_RAW.isdigit() else None
